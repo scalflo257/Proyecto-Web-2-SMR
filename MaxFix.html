@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MaxFix | Tienda de informática</title>
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/MaxFix.css">
+</head>
+<body>
+  <input type="checkbox" id="modo-check" class="oculto">
+<header>
+    <img src="images/logo.png" alt="Logo MaxFix" class="logo">
+
+    <nav>
+      <ul class="menu">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#productos">Productos</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#multimedia">Multimedia</a></li>
+        <li><a href="#ayuda">Ayuda</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+
+    <label for="modo-check" id="modo">
+      <span class="txt-claro">🌙 Modo oscuro</span>
+      <span class="txt-oscuro">☀️ Modo claro</span>
+    </label>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <video autoplay muted loop playsinline class="video-fondo">
+        <source src="video/fondo.mp4" type="video/mp4">
+      </video>
+      <div class="hero-texto">
+        <h1>Todo para tu ordenador</h1>
+        <p>Componentes, móviles, periféricos, sonido y servicio técnico en un solo sitio.</p>
+        <a href="#productos" class="boton">Ver productos</a>
+      </div>
+    </section>
+    <section id="categorias" class="contenedor">
+      <h2>¿Qué vendemos?</h2>
+
+      <div class="dos-columnas-lista">
+        <div class="tarjeta">
+          <h3>Nuestras categorías</h3>
+          <ul>
+            <li>Componentes
+              <ul>
+                <li>Tarjetas gráficas</li>
+                <li>Procesadores</li>
+                <li>Placas base</li>
+                <li>Memoria RAM y discos SSD</li>
+              </ul>
+            </li>
+            <li>Periféricos
+              <ul>
+                <li>Teclados</li>
+                <li>Ratones</li>
+                <li>Monitores</li>
+              </ul>
+            </li>
+            <li>Sonido
+              <ul>
+                <li>Auriculares</li>
+                <li>Altavoces</li>
+              </ul>
+            </li>
+            <li>Móviles, consolas y videojuegos</li>
+          </ul>
+        </div>
+
+        <div class="tarjeta">
+          <h3>Cómo comprar en 4 pasos</h3>
+          <ol>
+            <li>Elige tu producto
+              <ol type="a">
+                <li>Mira el catálogo</li>
+                <li>Compara precios</li>
+              </ol>
+            </li>
+            <li>Añádelo a la cesta</li>
+            <li>Elige el método de pago
+              <ol type="a">
+                <li>Tarjeta</li>
+                <li>Transferencia</li>
+                <li>Pago en tienda</li>
+              </ol>
+            </li>
+            <li>Recíbelo en casa en 24/48 horas</li>
+          </ol>
+        </div>
+      </div>
+      <h3>Sobre nosotros</h3>
+      <p class="columnas">
+        En MaxFix ayudamos a nuestros clientes a montar, reparar y mejorar sus equipos.
+        Trabajamos con las mejores marcas del mercado y siempre buscamos el mejor precio para ti.
+        Nuestro equipo técnico revisa cada producto antes de enviarlo para que llegue en perfecto estado.
+        Además de vender componentes, móviles, consolas y videojuegos, ofrecemos servicio de mantenimiento
+        de ordenadores: limpieza, formateo, instalación de programas, cambio de piezas y recuperación de datos.
+        Si tienes dudas, pásate por la tienda o escríbenos. Te asesoramos sin compromiso y te ayudamos a elegir
+        lo que de verdad necesitas, sin gastar de más.
+      </p>
+    </section>
+    <section id="productos" class="contenedor">
+      <h2>Productos destacados</h2>
+      <div class="galeria">
+        <figure><img src="images/grafica.jpg" alt="Tarjeta gráfica"><figcaption>Tarjeta gráfica RTX<br><span>499,99 €</span></figcaption></figure>
+        <figure><img src="images/procesador.jpg" alt="Procesador"><figcaption>Procesador 8 núcleos<br><span>229,90 €</span></figcaption></figure>
+        <figure><img src="images/placa.jpg" alt="Placa base"><figcaption>Placa base ATX<br><span>139,95 €</span></figcaption></figure>
+        <figure><img src="images/ram.jpg" alt="Memoria RAM"><figcaption>RAM 16 GB DDR5<br><span>74,90 €</span></figcaption></figure>
+
+        <figure><img src="images/ssd.jpg" alt="Disco SSD"><figcaption>SSD 1 TB NVMe<br><span>69,99 €</span></figcaption></figure>
+        <figure><img src="images/fuente.jpg" alt="Fuente de alimentación"><figcaption>Fuente 750 W<br><span>89,00 €</span></figcaption></figure>
+        <figure><img src="images/caja.jpg" alt="Caja de PC"><figcaption>Caja gaming RGB<br><span>79,95 €</span></figcaption></figure>
+        <figure><img src="images/ventilador.jpg" alt="Refrigeración"><figcaption>Ventilador / Disipador<br><span>34,90 €</span></figcaption></figure>
+
+        <figure><img src="images/teclado.jpg" alt="Teclado gaming"><figcaption>Teclado mecánico<br><span>59,99 €</span></figcaption></figure>
+        <figure><img src="images/raton.jpg" alt="Ratón gaming"><figcaption>Ratón gaming<br><span>29,95 €</span></figcaption></figure>
+        <figure><img src="images/monitor.jpg" alt="Monitor"><figcaption>Monitor 27" 144 Hz<br><span>219,00 €</span></figcaption></figure>
+        <figure><img src="images/auriculares.jpg" alt="Auriculares"><figcaption>Auriculares con micro<br><span>49,90 €</span></figcaption></figure>
+
+        <figure><img src="images/altavoces.jpg" alt="Altavoces"><figcaption>Altavoces 2.0<br><span>39,95 €</span></figcaption></figure>
+        <figure><img src="images/movil.jpg" alt="Smartphone"><figcaption>Smartphone 128 GB<br><span>299,00 €</span></figcaption></figure>
+        <figure><img src="images/consola.jpg" alt="Consola"><figcaption>Consola de sobremesa<br><span>449,99 €</span></figcaption></figure>
+        <figure><img src="images/portatil.jpg" alt="Portátil"><figcaption>Portátil 15,6"<br><span>649,00 €</span></figcaption></figure>
+      </div>
+    </section>
+
+    <section id="servicios" class="contenedor">
+      <h2>Servicio técnico y mantenimiento</h2>
+      <div class="tabla-caja">
+        <table>
+          <thead>
+            <tr>
+              <th>Servicio</th>
+              <th>Qué incluye</th>
+              <th>Tiempo</th>
+              <th>Garantía</th>
+              <th>Precio</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Limpieza de PC</td><td>Polvo y pasta térmica</td><td>24 h</td><td>1 mes</td><td>25 €</td></tr>
+            <tr><td>Formateo</td><td>Windows + drivers</td><td>48 h</td><td>3 meses</td><td>40 €</td></tr>
+            <tr><td>Cambio de pieza</td><td>Montaje de componente</td><td>24 h</td><td>6 meses</td><td>30 €</td></tr>
+            <tr><td>Recuperar datos</td><td>Rescate de ficheros</td><td>5 días</td><td>1 mes</td><td>90 €</td></tr>
+            <tr><td>Montaje de PC</td><td>PC completo a medida</td><td>3 días</td><td>2 años</td><td>80 €</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="multimedia" class="multimedia">
+      <div class="contenedor">
+        <h2>Multimedia</h2>
+
+        <div class="videos">
+          <div class="tarjeta">
+            <h3>Reparaciones</h3>
+            <video controls><source src="video/reparacion.mp4" type="video/mp4"></video>
+          </div>
+          <div class="tarjeta">
+            <h3>Novedades</h3>
+            <video controls><source src="video/novedades.mp4" type="video/mp4"></video>
+          </div>
+          <div class="tarjeta">
+            <h3>Gaming</h3>
+            <video controls><source src="video/gaming.mp4" type="video/mp4"></video>
+          </div>
+        </div>
+
+        <div class="tarjeta">
+          <h3>Música de la tienda</h3>
+          <audio controls autoplay loop><source src="audio/musica.mp3" type="audio/mpeg"></audio>
+        </div>
+
+        <div class="tarjeta">
+          <h3>Ofertas de la semana (iframe)</h3>
+          <iframe src="pages/ofertas.html" title="Ofertas de la semana" class="iframe-ofertas"></iframe>
+        </div>
+      </div>
+    </section>
+    <section id="ayuda" class="contenedor">
+      <h2>Preguntas frecuentes</h2>
+
+      <details>
+        <summary>¿Cuánto tarda el envío?</summary>
+        <p>Los pedidos se entregan en 24/48 horas.</p>
+      </details>
+
+      <details>
+        <summary>¿Puedo devolver un producto?</summary>
+        <p>Sí, tienes 30 días para devolverlo si está sin usar y en su caja original.</p>
+      </details>
+
+      <details>
+        <summary>¿Reparan móviles y portátiles?</summary>
+        <p>Sí, reparamos ordenadores, portátiles y móviles.</p>
+      </details>
+
+      <details>
+        <summary>¿Qué formas de pago aceptan?</summary>
+        <p>Tarjeta, transferencia bancaria y pago en tienda.</p>
+      </details>
+    </section>
+    <section id="contacto" class="contenedor">
+      <h2>Contacto</h2>
+      <div class="dos-columnas-lista">
+
+        <form id="formulario" class="tarjeta" action="mailto:info@tecnomax.es" method="post" enctype="text/plain">
+          <label for="nombre">Nombre</label>
+          <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+
+          <label for="email">Correo electrónico</label>
+          <input type="email" id="email" name="email" placeholder="tucorreo@ejemplo.com" required>
+
+          <label for="edad">Edad</label>
+          <input type="number" id="edad" name="edad" min="1" max="120" placeholder="Tu edad">
+
+          <label for="direccion">Dirección</label>
+          <input type="text" id="direccion" name="direccion" placeholder="Calle, número, piso">
+
+          <label for="cp">Código postal</label>
+          <input type="text" id="cp" name="codigo_postal" maxlength="5" pattern="[0-9]{5}" placeholder="28013">
+
+          <label for="provincia">Provincia</label>
+          <input type="text" id="provincia" name="provincia" placeholder="Tu provincia">
+
+          <label for="motivo">Motivo</label>
+          <select id="motivo" name="motivo">
+            <option>Consulta de producto</option>
+            <option>Servicio técnico</option>
+            <option>Otro</option>
+          </select>
+
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribe tu mensaje"></textarea>
+
+          <button type="submit" class="boton">Enviar</button>
+          <button type="reset" class="boton secundario">Borrar</button>
+        </form>
+        
+        <!-- Número Telefónico Inventado -->
+        <div class="tarjeta">
+          <h3>📍 Dónde estamos</h3>
+          <p>Calle Juan Cuadrado - · 04620 Madrid<br>Tel. 932 253 657</p>
+          <iframe
+            src="https://www.google.com/maps?q=Vera,+Almer%C3%ADa&output=embed"
+            title="Mapa de Google" class="mapa" loading="lazy"></iframe>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <footer>
+    <img src="images/logo-pie.png" alt="Logo MaxFix" class="logo-pie">
+    <p>© 2026 MaxFix · Proyecto web · Sebastián </p>
+  </footer>
+
+</body>
+</html>
